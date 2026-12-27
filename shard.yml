@@ -1,0 +1,10 @@
+name: ara5131
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Narrative Game Design Organizer — narrative game design organizer with cards, collections, records and shared responsibilities (ARA 5131, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5131:
+    main: src/main.cr
